@@ -1,0 +1,37 @@
+﻿@using WebAppCoreMVCCodeFirst._24._03._2023_22.Models
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_MainLayOutView.cshtml";
+}
+@model List<Student>
+
+<link href="c:\users\s_esr\source\repos\webappcoremvccodefirst.24.03.2023_22\webappcoremvccodefirst.24.03.2023_22\wwwroot\twitter-bootstrap\css\bootstrap.css" rel="stylesheet" />
+<h1>Students</h1>
+
+<table class="table table-bordered table-striped">
+    |
+    <tr>
+        <th>Student ID</th>
+        <th>Student Name</th>
+        <th>Delete</th>
+        <th>Update</th>
+        <th>Student Details</th>
+    </tr>
+    @foreach (var x in Model)
+    {
+        <tr>
+            <td>
+                @x.StudentdsID
+
+
+            </td>
+            <td>@x.StudentdsName</td>
+            <td><a href="/Student/removeStudent/@x.StudentdsID" class="btn btn-danger">DELETE</a></td>
+            <td><a href="/Student/updateStudents/@x.StudentdsID" class="btn btn-info">UPDATE</a></td>
+            <td><a href="/Student/ViewStudent/@x.StudentdsID" class="btn btn-primary">DETAILS</a></td>
+        </tr>
+    }
+</table>
+<a href="/Student/newStudent" class="btn btn-primary">NEW STUDENT</a>
+
+

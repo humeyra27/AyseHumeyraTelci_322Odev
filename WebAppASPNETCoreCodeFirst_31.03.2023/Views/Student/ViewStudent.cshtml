@@ -1,0 +1,35 @@
+﻿@model WebAppCoreMVCCodeFirst._24._03._2023_22.Models.Student
+
+@{
+    ViewData["Title"] = "View Student";
+    Layout = "~/Views/Shared/_MainLayoutView.cshtml";
+}
+
+<div class="container p-4" style="border: 1px solid #d3d3d3; border-radius: 10px; background-color: #fcfcfc;">
+
+    <h3 class="text-primary" style="text-align: center;">-- STUDENT INFORMATION --</h3>
+    <hr style="border-top: 2px solid #b0c4de;" />
+
+    <div style="font-size: 17px; line-height: 2.0; margin-left: 15px;">
+        ID Number:
+        <span class="text-muted">@Model.StudentdsID</span>
+        <br />
+
+        First Name:
+        <span>@Model.StudentdsName</span>
+        <br />
+
+        Last Name:
+        <span>@Model.StudentdsSurname</span>
+        <br />
+
+        Dept. Code:
+        <span>@Model.DepartmentID</span>
+        <br />
+    </div>
+
+    <br />
+    <div style="text-align: center;">
+        <a href="/Student/Index" class="btn btn-outline-dark">Return to List</a>
+    </div>
+</div>
